@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <section>
+    
+    
+    <div class="signin-container">
+      <h1>Sign In</h1>
+      <form id="signinForm">
+        <input class="data" type="email" id="signinEmail" placeholder="Enter Email" required />
+        <input class="data" type="password" id="signinPassword" placeholder="Password" required />
+        <button type="submit" class="signin-btn" >Sign In</button>
+      </form>
+
+      <div class="last">
+        <p>Don't have an account?</p>
+        <a href="./signUp.html">Register Now</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+
+    // sign in 
+
+document.querySelector("#signinForm").addEventListener("submit", (e)=>{
+    e.preventDefault();
+
+    let email= document.getElementById("signinEmail").value.trim();
+    let password= document.getElementById("signinPassword").value.trim();
+
+let storedItem = localStorage.getItem(email);
+if(!storedItem){
+  alert ("User not found! Create account");
+  return;
+}
+let user = JSON.parse(storedItem)
+if(user.password != password){
+  alert("The password is incorrect")
+  return;
+}
+
+  localStorage.setItem("loggedInEmail", email);
+alert("Sign In successful..")
+window.location.href = "./Notes.html";
+})
+  </script>
+</body>
+
+</html>
+

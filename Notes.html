@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="notes.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    
+    <div class="container">
+        <section class="left">
+            <h2>Pocket</h2>
+            <div class="icon">
+                <i class="ri-add-line add-icon"></i>
+            </div>
+        </section>
+        <hr>
+        <section class="right">
+            <div class="search">
+                <div class="bhai">
+                    <i class="ri-search-line search-icon"></i>
+                <input type="text" placeholder="Search" id="searchInput">
+                </div>
+                <div class="btnlogout">
+                    <button id="logoutBtn">Logout</button>
+                </div>
+            </div>
+            
+            <p class="head">Notes</p>
+            <div class="cards">
+                <!-- <div class="card">
+                    <div class="card-content">
+                        <h1>notes 1</h1>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed, corrupti! Molestias officia
+                            harum sint dolores! Deleniti dolorem suscipit odit laudantium hic nostrum sequi, quos
+                            architecto rem eligendi quas molestias ea corporis asperiores unde. Odio nisi, nostrum sunt,
+                            beatae tenetur soluta perspiciatis natus, minus expedita provident alias consequatur cumque
+                            harum assumenda officia dolores eius quo illum qui. Culpa, amet commodi. Odit illum quae
+                            laborum magnam magni repudiandae veniam molestiae, nemo eveniet tenetur officiis sed
+                            architecto accusamus fugiat fugit ea. Culpa, dolores mollitia doloremque quaerat deleniti
+                            illum quos asperiores ea, repudiandae ut dolorum quo minus ipsum rem corrupti ratione
+                            corporis. Nostrum, ullam repudiandae.</p>
+                    </div>
+
+                    <div class="icon delete">
+                        <i class="ri-delete-bin-5-fill"></i>
+                    </div>
+                    <div class="icon pencil">
+                        <i class="ri-pencil-fill"></i>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h1>notes 1</h1>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed, corrupti! Molestias officia
+                            harum sint dolores! Deleniti dolorem suscipit odit laudantium hic nostrum sequi, quos
+                            architecto rem eligendi quas molestias ea corporis asperiores unde. Odio nisi, nostrum sunt,
+                            beatae tenetur soluta perspiciatis natus, minus expedita provident alias consequatur cumque
+                            harum assumenda officia dolores eius quo illum qui. Culpa, amet commodi. Odit illum quae
+                            laborum magnam magni repudiandae veniam molestiae, nemo eveniet tenetur officiis sed
+                            architecto accusamus fugiat fugit ea. Culpa, dolores mollitia doloremque quaerat deleniti
+                            illum quos asperiores ea, repudiandae ut dolorum quo minus ipsum rem corrupti ratione
+                            corporis. Nostrum, ullam repudiandae.</p>
+                    </div>
+                    <div class="icon delete">
+                        <i class="ri-delete-bin-5-fill"></i>
+                    </div>
+                    <div class="icon pencil">
+                        <i class="ri-pencil-fill"></i>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h1>notes 1</h1>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed, corrupti! Molestias officia
+                            harum sint dolores! Deleniti dolorem suscipit odit laudantium hic nostrum sequi, quos
+                            architecto rem eligendi quas molestias ea corporis asperiores unde. Odio nisi, nostrum sunt,
+                            beatae tenetur soluta perspiciatis natus, minus expedita provident alias consequatur cumque
+                            harum assumenda officia dolores eius quo illum qui. Culpa, amet commodi. Odit illum quae
+                            laborum magnam magni repudiandae veniam molestiae, nemo eveniet tenetur officiis sed
+                            architecto accusamus fugiat fugit ea. Culpa, dolores mollitia doloremque quaerat deleniti
+                            illum quos asperiores ea, repudiandae ut dolorum quo minus ipsum rem corrupti ratione
+                            corporis. Nostrum, ullam repudiandae.</p>
+                    </div>
+                    <div class="icon delete">
+                        <i class="ri-delete-bin-5-fill"></i>
+                    </div>
+                    <div class="icon pencil">
+                        <i class="ri-pencil-fill"></i>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h1>notes 1</h1>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed, corrupti! Molestias officia
+                            harum sint dolores! Deleniti dolorem suscipit odit laudantium hic nostrum sequi, quos
+                            architecto rem eligendi quas molestias ea corporis asperiores unde. Odio nisi, nostrum sunt,
+                            beatae tenetur soluta perspiciatis natus, minus expedita provident alias consequatur cumque
+                            harum assumenda officia dolores eius quo illum qui. Culpa, amet commodi. Odit illum quae
+                            laborum magnam magni repudiandae veniam molestiae, nemo eveniet tenetur officiis sed
+                            architecto accusamus fugiat fugit ea. Culpa, dolores mollitia doloremque quaerat deleniti
+                            illum quos asperiores ea, repudiandae ut dolorum quo minus ipsum rem corrupti ratione
+                            corporis. Nostrum, ullam repudiandae.</p>
+                    </div>
+                    <div class="icon delete">
+                        <i class="ri-delete-bin-5-fill"></i>
+                    </div>
+                    <div class="icon pencil">
+                        <i class="ri-pencil-fill"></i>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+    </div>
+    
+    <!-- POPUP FORM -->
+    <div class="popup-overlay" id="popupContainer">
+        <div class="popup">
+            <h2>Create New Note</h2>
+            <input type="text" id="noteTitle" placeholder="Note Title" />
+            <textarea id="noteContent" placeholder="Note Content"></textarea>
+            <div class="popup-buttons">
+                <button id="addNote">Add</button>
+                <button id="closePopup">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="notes.js"></script>
+</body>
+
+</html>
